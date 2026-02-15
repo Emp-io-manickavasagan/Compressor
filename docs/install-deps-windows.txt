@@ -1,0 +1,42 @@
+Windows Build Dependencies Installation Guide
+==============================================
+
+To build the portable Windows version, you need:
+
+1. MSYS2 (Recommended - easiest method)
+   Download: https://www.msys2.org/
+   
+   After installing MSYS2, open "MSYS2 MinGW 64-bit" terminal and run:
+   
+   pacman -Syu
+   pacman -S mingw-w64-x86_64-cmake mingw-w64-x86_64-gcc mingw-w64-x86_64-qt6 mingw-w64-x86_64-zstd
+   
+   Then run build from MSYS2 terminal:
+   cd /c/path/to/project
+   ./build.sh
+
+2. Visual Studio (Alternative method)
+   Download: https://visualstudio.microsoft.com/downloads/
+   
+   Install "Desktop development with C++" workload
+   
+   Then install:
+   - CMake: https://cmake.org/download/
+   - Qt6: https://www.qt.io/download-qt-installer
+   - vcpkg for zstd:
+     git clone https://github.com/Microsoft/vcpkg.git
+     cd vcpkg
+     .\bootstrap-vcpkg.bat
+     .\vcpkg install zstd:x64-windows
+
+3. Qt Creator (Easiest GUI method)
+   Download: https://www.qt.io/download-qt-installer
+   
+   Qt Creator includes CMake and compiler.
+   Just open CMakeLists.txt in Qt Creator and click Build.
+
+After installation, run:
+  build.bat
+
+To create portable package:
+  package-windows.bat

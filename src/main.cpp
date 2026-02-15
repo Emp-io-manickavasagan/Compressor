@@ -1,0 +1,11 @@
+#include "compressor.h"
+#include <QApplication>
+
+int main(int argc, char *argv[]) {
+    QApplication app(argc, argv);
+    
+    CompressionGUI window;
+    window.show();
+    
+    return app.exec();
+}
