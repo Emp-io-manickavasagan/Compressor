@@ -3,7 +3,6 @@ build/
 build-*/
 
 # Portable packages (keep the folder but ignore contents)
-portable-releases/
 
 # Python virtual environment (original project)
 .venv/

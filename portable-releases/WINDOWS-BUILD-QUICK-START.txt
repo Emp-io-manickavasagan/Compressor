@@ -1,0 +1,170 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║              WINDOWS BUILD - QUICK START GUIDE                               ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+⚠️  IMPORTANT: You need a Windows 10/11 machine to build this version
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 FASTEST METHOD (MSYS2 - Recommended)
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Download MSYS2:
+   https://www.msys2.org/
+
+2. Install MSYS2 (follow installer)
+
+3. Open "MSYS2 MinGW 64-bit" terminal
+
+4. Install dependencies:
+   pacman -Syu
+   pacman -S mingw-w64-x86_64-cmake mingw-w64-x86_64-gcc mingw-w64-x86_64-qt6 mingw-w64-x86_64-zstd
+
+5. Navigate to project:
+   cd /c/path/to/Compressor_v5.3/src
+
+6. Build:
+   ./build.bat
+
+7. Package:
+   ./package-windows.bat
+
+8. Create ZIP:
+   - Open Windows Explorer
+   - Go to ../portable-releases/
+   - Right-click "Compressor-Windows-Portable" folder
+   - "Send to" → "Compressed (zipped) folder"
+
+9. Done! You now have:
+   Compressor-Windows-Portable.zip
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📦 WHAT YOU'LL GET
+═══════════════════════════════════════════════════════════════════════════════
+
+portable-releases/
+└── Compressor-Windows-Portable/
+    ├── Compressor.exe          ← Main application
+    ├── Qt6Core.dll             ← Qt libraries
+    ├── Qt6Gui.dll
+    ├── Qt6Widgets.dll
+    ├── libzstd.dll             ← ZSTD library
+    ├── libgcc_s_seh-1.dll      ← MinGW runtime
+    ├── libstdc++-6.dll
+    ├── libwinpthread-1.dll
+    ├── platforms/
+    │   └── qwindows.dll        ← Qt platform plugin
+    └── README.txt
+
+Then ZIP it:
+└── Compressor-Windows-Portable.zip (~20 MB)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🧪 TESTING
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Navigate to: portable-releases/Compressor-Windows-Portable/
+2. Double-click: Compressor.exe
+3. Test compress:
+   - Click "Compress" tab
+   - Browse for a file
+   - Click "Compress"
+   - Verify .zst file created
+4. Test decompress:
+   - Click "Decompress" tab
+   - Browse for .zst file
+   - Click "Decompress"
+   - Verify original file restored
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🐛 TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════════════════
+
+Problem: "cmake not found"
+→ Install: pacman -S mingw-w64-x86_64-cmake
+
+Problem: "Qt not found"
+→ Install: pacman -S mingw-w64-x86_64-qt6
+
+Problem: "ZSTD not found"
+→ Install: pacman -S mingw-w64-x86_64-zstd
+
+Problem: "VCRUNTIME140.dll missing" (when testing)
+→ Install Visual C++ Redistributable:
+  https://aka.ms/vs/17/release/vc_redist.x64.exe
+
+Problem: Missing DLLs in package
+→ Re-run: package-windows.bat
+
+═══════════════════════════════════════════════════════════════════════════════
+
+⏱️  TIME ESTIMATE
+═══════════════════════════════════════════════════════════════════════════════
+
+MSYS2 installation:     5-10 minutes
+Dependencies install:   5-10 minutes
+Build:                  2-3 minutes
+Package:                1-2 minutes
+Testing:                2-3 minutes
+────────────────────────────────────────────────────────────────────────────────
+TOTAL:                  15-30 minutes
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📖 DETAILED GUIDE
+═══════════════════════════════════════════════════════════════════════════════
+
+For complete instructions with alternative methods:
+→ BUILD-WINDOWS-VERSION.md
+
+For dependency details:
+→ ../docs/install-deps-windows.txt
+
+For build details:
+→ ../docs/BUILD-SUMMARY.md
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ CHECKLIST
+═══════════════════════════════════════════════════════════════════════════════
+
+Before building:
+□ Windows 10/11 (64-bit)
+□ MSYS2 installed
+□ Dependencies installed
+
+Building:
+□ Run build.bat
+□ Executable created
+□ Run package-windows.bat
+□ Portable folder created
+
+Testing:
+□ Compressor.exe runs
+□ Can compress files
+□ Can decompress files
+□ All DLLs present
+
+Distribution:
+□ Create ZIP file
+□ Test on clean Windows
+□ Upload for distribution
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎯 RESULT
+═══════════════════════════════════════════════════════════════════════════════
+
+After following this guide, you'll have:
+
+✅ Compressor-Windows-Portable.zip (~20 MB)
+✅ Ready to distribute to Windows users
+✅ Works on Windows 10/11 without installation
+✅ Identical functionality to Linux version
+
+═══════════════════════════════════════════════════════════════════════════════

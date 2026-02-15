@@ -1,0 +1,150 @@
+================================================================================
+ZSTD COMPRESSOR - LINUX INSTALLATION GUIDE
+================================================================================
+
+QUICK INSTALL (Recommended)
+----------------------------
+
+1. Extract the archive:
+   $ tar -xzf Compressor-Linux-Portable.tar.gz
+
+2. Enter the directory:
+   $ cd Compressor-Linux-Portable
+
+3. Run the application:
+   $ ./Compressor.sh
+
+   OR double-click Compressor.sh in your file manager
+
+That's it! No installation required.
+
+================================================================================
+DETAILED INSTRUCTIONS
+================================================================================
+
+STEP 1: Download
+----------------
+Download: Compressor-Linux-Portable.tar.gz
+
+STEP 2: Extract
+---------------
+Option A - Command Line:
+  $ tar -xzf Compressor-Linux-Portable.tar.gz
+
+Option B - File Manager:
+  Right-click → Extract Here
+
+STEP 3: Run
+-----------
+Option A - Command Line:
+  $ cd Compressor-Linux-Portable
+  $ ./Compressor.sh
+
+Option B - File Manager:
+  1. Open Compressor-Linux-Portable folder
+  2. Double-click Compressor.sh
+  3. If prompted, select "Run" or "Execute"
+
+Option C - Desktop Entry (Optional):
+  Double-click Compressor.desktop
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Problem: "Permission denied"
+Solution:
+  $ chmod +x Compressor.sh
+  $ ./Compressor.sh
+
+Problem: "Library not found"
+Solution:
+  The package includes all libraries. Check your glibc version:
+  $ ldd --version
+  Required: glibc 2.31 or newer
+
+Problem: Application won't start
+Solution:
+  1. Check you have X11 or Wayland display server
+  2. Try running from terminal to see error messages:
+     $ ./Compressor.sh
+
+Problem: "Cannot open display"
+Solution:
+  Ensure you're running in a graphical environment, not SSH without X forwarding
+
+================================================================================
+SYSTEM REQUIREMENTS
+================================================================================
+
+Operating System:
+  • Ubuntu 20.04 or newer
+  • Fedora 32 or newer
+  • Debian 11 or newer
+  • Arch Linux (any recent version)
+  • openSUSE Leap 15.2 or newer
+  • Other modern Linux distributions
+
+System Libraries:
+  • glibc 2.31 or newer (usually pre-installed)
+  • X11 or Wayland display server
+
+Disk Space:
+  • ~50 MB for the application
+  • Additional space for compressed files
+
+================================================================================
+CREATING A DESKTOP SHORTCUT (Optional)
+================================================================================
+
+To add to your application menu:
+
+1. Copy the desktop file:
+   $ cp Compressor.desktop ~/.local/share/applications/
+
+2. Make it executable:
+   $ chmod +x ~/.local/share/applications/Compressor.desktop
+
+3. Update the Exec path in the file to point to your installation
+
+The application should now appear in your application menu.
+
+================================================================================
+UNINSTALLATION
+================================================================================
+
+Simply delete the Compressor-Linux-Portable folder:
+  $ rm -rf Compressor-Linux-Portable
+
+If you created a desktop shortcut:
+  $ rm ~/.local/share/applications/Compressor.desktop
+
+================================================================================
+USAGE
+================================================================================
+
+COMPRESS A FILE:
+1. Click "Compress" tab
+2. Click "Browse Input" and select file
+3. Output file is auto-named (adds .zst)
+4. Click "Compress" button
+5. Wait for completion
+
+DECOMPRESS A FILE:
+1. Click "Decompress" tab
+2. Click "Browse Input" and select .zst file
+3. Output file is auto-named
+4. Click "Decompress" button
+5. Wait for completion
+
+See USER-GUIDE.md for detailed usage instructions.
+
+================================================================================
+SUPPORT
+================================================================================
+
+For issues or questions:
+  • Check the USER-GUIDE.md file
+  • Report bugs with: OS version, error message, file size
+
+================================================================================

@@ -1,0 +1,190 @@
+================================================================================
+ZSTD COMPRESSOR - WINDOWS INSTALLATION GUIDE
+================================================================================
+
+QUICK INSTALL (Recommended)
+----------------------------
+
+1. Extract the ZIP file:
+   Right-click Compressor-Windows-Portable.zip → Extract All
+
+2. Open the extracted folder:
+   Compressor-Windows-Portable
+
+3. Run the application:
+   Double-click Compressor.exe
+
+That's it! No installation required.
+
+================================================================================
+DETAILED INSTRUCTIONS
+================================================================================
+
+STEP 1: Download
+----------------
+Download: Compressor-Windows-Portable.zip
+
+STEP 2: Extract
+---------------
+Option A - Windows Explorer:
+  1. Right-click the ZIP file
+  2. Select "Extract All..."
+  3. Choose destination
+  4. Click "Extract"
+
+Option B - 7-Zip (if installed):
+  1. Right-click the ZIP file
+  2. Select "7-Zip" → "Extract to Compressor-Windows-Portable\"
+
+STEP 3: Run
+-----------
+1. Open the Compressor-Windows-Portable folder
+2. Double-click Compressor.exe
+3. If Windows SmartScreen appears, click "More info" → "Run anyway"
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Problem: "VCRUNTIME140.dll is missing"
+Solution:
+  Install Visual C++ Redistributable:
+  https://aka.ms/vs/17/release/vc_redist.x64.exe
+  
+  1. Download the file
+  2. Run the installer
+  3. Restart your computer
+  4. Try running Compressor.exe again
+
+Problem: "Qt6Core.dll is missing"
+Solution:
+  The package should include all DLLs. Try:
+  1. Re-extract the ZIP file
+  2. Ensure all files were extracted
+  3. Check antivirus didn't quarantine files
+
+Problem: Windows Defender blocks the application
+Solution:
+  1. Click "More info"
+  2. Click "Run anyway"
+  
+  OR add an exception:
+  1. Open Windows Security
+  2. Virus & threat protection
+  3. Manage settings
+  4. Add exclusion → Folder
+  5. Select Compressor-Windows-Portable folder
+
+Problem: Application won't start
+Solution:
+  1. Ensure you're running Windows 10 or 11 (64-bit)
+  2. Check all DLL files are present in the folder
+  3. Try running as Administrator (right-click → Run as administrator)
+
+================================================================================
+SYSTEM REQUIREMENTS
+================================================================================
+
+Operating System:
+  • Windows 10 (64-bit) or newer
+  • Windows 11 (64-bit)
+
+System Requirements:
+  • Visual C++ Redistributable (usually pre-installed)
+  • ~30 MB disk space for application
+  • Additional space for compressed files
+
+Processor:
+  • Any modern 64-bit processor
+  • More cores = faster compression
+
+Memory:
+  • 2 GB RAM minimum
+  • 4 GB RAM recommended
+
+================================================================================
+CREATING A DESKTOP SHORTCUT (Optional)
+================================================================================
+
+1. Right-click Compressor.exe
+2. Select "Send to" → "Desktop (create shortcut)"
+3. Rename the shortcut if desired
+
+OR
+
+1. Right-click Compressor.exe
+2. Select "Create shortcut"
+3. Drag the shortcut to your Desktop
+
+================================================================================
+PINNING TO TASKBAR (Optional)
+================================================================================
+
+1. Right-click Compressor.exe
+2. Select "Pin to taskbar"
+
+OR
+
+1. Run Compressor.exe
+2. Right-click the taskbar icon
+3. Select "Pin to taskbar"
+
+================================================================================
+UNINSTALLATION
+================================================================================
+
+Simply delete the Compressor-Windows-Portable folder:
+1. Close the application if running
+2. Delete the folder
+3. Delete desktop shortcut if created
+
+No registry entries or system files are modified.
+
+================================================================================
+USAGE
+================================================================================
+
+COMPRESS A FILE:
+1. Click "Compress" tab
+2. Click "Browse Input" and select file
+3. Output file is auto-named (adds .zst)
+4. Click "Compress" button
+5. Wait for completion
+
+DECOMPRESS A FILE:
+1. Click "Decompress" tab
+2. Click "Browse Input" and select .zst file
+3. Output file is auto-named
+4. Click "Decompress" button
+5. Wait for completion
+
+See USER-GUIDE.md for detailed usage instructions.
+
+================================================================================
+WINDOWS FIREWALL
+================================================================================
+
+This application does NOT require internet access.
+If Windows Firewall prompts you, you can safely deny network access.
+
+================================================================================
+ANTIVIRUS SOFTWARE
+================================================================================
+
+Some antivirus software may flag new executables as suspicious.
+This is a false positive. The application is safe.
+
+If your antivirus blocks it:
+1. Add an exception for the Compressor-Windows-Portable folder
+2. Or temporarily disable antivirus during first run
+3. Re-enable antivirus after confirming it works
+
+================================================================================
+SUPPORT
+================================================================================
+
+For issues or questions:
+  • Check the USER-GUIDE.md file
+  • Report bugs with: Windows version, error message, file size
+
+================================================================================

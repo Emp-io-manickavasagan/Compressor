@@ -1,0 +1,2 @@
+# This file ensures the portable-releases directory is tracked by git
+# The actual release files are ignored by .gitignore
